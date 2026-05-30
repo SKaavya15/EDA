@@ -141,33 +141,6 @@ The project includes:
 
 ---
 
-# Folder Structure
-
-```bash
-Housing-Price-Prediction/
-│
-├── dataset/
-│   ├── Housing.csv
-│   ├── Housing_Filled.csv
-│   └── Housingfeatures.csv
-│
-├── notebooks/
-│   └── EDA.ipynb
-│
-├── images/
-│   └── Housing_Analysis.png
-│
-├── scripts/
-│   ├── preprocessing.py
-│   ├── featureengineering.py
-│   ├── visualization.py
-│   └── modelbuilding.py
-│
-└── README.md
-```
-
----
-
 # Installation
 
 Install required libraries:
