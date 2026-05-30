@@ -1,0 +1,14 @@
+ Project Insights
+
+* House area has a strong impact on price. Larger houses usually cost more.
+* Houses with air conditioning have higher prices than houses without AC.
+* More parking spaces increase the property value.
+* Furnished houses are generally more expensive than unfurnished houses.
+* Outliers were found in the price column, showing some extremely expensive houses.
+* Most houses belong to the medium price range.
+* Feature engineering improved the understanding of the dataset.
+* Label Encoding converted categorical data into numerical format for machine learning.
+* Feature scaling helped normalize the data and improve model performance.
+* Correlation analysis showed strong relationships between area, bathrooms, parking, and price.
+* Linear Regression successfully predicted housing prices based on the features.
+* Data preprocessing improved the quality and reliability of the dataset.
